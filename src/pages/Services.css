@@ -1,0 +1,65 @@
+
+.services-intro {
+  max-width: 650px;
+  margin-bottom: 45px;
+}
+
+.services-intro h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.services-intro p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.services-list {
+  border-top: 1px solid #e5e5e5;
+}
+
+.service-item {
+  display: grid;
+  grid-template-columns: 70px 1fr 40px;
+  align-items: center;
+  gap: 25px;
+  padding: 32px 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.service-number {
+  color: #5271ff;
+  font-weight: 700;
+}
+
+.service-item h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.service-item p {
+  color: #666;
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+.service-arrow {
+  font-size: 24px;
+  color: #5271ff;
+}
+
+@media (max-width: 600px) {
+  .services-intro h2 {
+    font-size: 29px;
+  }
+
+  .service-item {
+    grid-template-columns: 35px 1fr 20px;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .service-item h3 {
+    font-size: 18px;
+  }
+}
